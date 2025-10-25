@@ -128070,6 +128070,26 @@
                         "timezone": "Asia\/Phnom_Penh"
                     }
                 ]
+            },
+            {
+                "id": 5537,
+                "name": "Tboung Khmum",
+                "iso2": "25",
+                "iso3166_2": "KH-25",
+                "native": "ត្បូងឃ្មុំ",
+                "latitude": "11.98333333",
+                "longitude": "105.45000000",
+                "type": "province",
+                "timezone": "Asia\/Phnom_Penh",
+                "cities": [
+                    {
+                        "id": 157077,
+                        "name": "Suong",
+                        "latitude": "11.91666667",
+                        "longitude": "105.65000000",
+                        "timezone": "Asia\/Phnom_Penh"
+                    }
+                ]
             }
         ]
     },
